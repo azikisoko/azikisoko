@@ -26,6 +26,7 @@
 | --- | --- | --- |
 | [**DermaScan AI**](https://rayifortune.vercel.app/Projects/dermascan-ai) | Classifies skin-lesion images into 4 categories with a MobileNetV2 CNN and Grad-CAM heatmaps | 71.2% accuracy · 4 classes · 34K+ images · [live](https://dermascan-ai-3xrf.vercel.app/) |
 | [**Meema's Essentials**](https://rayifortune.vercel.app/Projects/meemas-essentials) | Production e-commerce for a fragrance brand: bank-transfer checkout, order tracking, admin dashboard | Next.js · PostgreSQL · Supabase · [live](https://meemas-essentials.vercel.app) |
+| [**Orente Grills**](https://rayifortune.vercel.app/Projects/orente-grills) | Online ordering for a grill restaurant: pickup or delivery, bank-transfer payment, live order tracking, admin panel | Next.js · PostgreSQL · 10 end-to-end tests · [live](https://orente-grills.vercel.app) |
 | [**Stephanie Cakes & Pastries**](https://rayifortune.vercel.app/Projects/stephanie-cakes) | Bakery website the owner runs through Sanity CMS, with one-tap WhatsApp ordering | Next.js · Sanity · edits live in 60s · [live](https://stephanie-cakes-omega.vercel.app) |
 | [**Dropbox → Airtable Link Generator**](https://rayifortune.vercel.app/Projects/dropbox-airtable-link-generator) | Safely re-runnable Python tool that generated Dropbox share links for Airtable records | 20K+ links · 2 APIs · 0 existing data overwritten |
 
