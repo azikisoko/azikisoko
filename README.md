@@ -28,6 +28,7 @@
 | [**Meema's Essentials**](https://rayifortune.vercel.app/Projects/meemas-essentials) | Production e-commerce for a fragrance brand: bank-transfer checkout, order tracking, admin dashboard | Next.js · PostgreSQL · Supabase · [live](https://meemas-essentials.vercel.app) |
 | [**Orente Grills**](https://rayifortune.vercel.app/Projects/orente-grills) | Online ordering for a grill restaurant: pickup or delivery, bank-transfer payment, live order tracking, admin panel | Next.js · PostgreSQL · 10 end-to-end tests · [live](https://orente-grills.vercel.app) |
 | [**Stephanie Cakes & Pastries**](https://rayifortune.vercel.app/Projects/stephanie-cakes) | Bakery website the owner runs through Sanity CMS, with one-tap WhatsApp ordering | Next.js · Sanity · edits live in 60s · [live](https://stephanie-cakes-omega.vercel.app) |
+| [**YouTube Automation Pipeline**](https://rayifortune.vercel.app/Projects/youtube-automation-pipeline) | Python pipeline that runs five YouTube channels: trending topics, fact-checked scripts, visuals, narration, editing and scheduled uploads | 5 channels · Claude API · FFmpeg · 644 tests |
 | [**Dropbox → Airtable Link Generator**](https://rayifortune.vercel.app/Projects/dropbox-airtable-link-generator) | Safely re-runnable Python tool that generated Dropbox share links for Airtable records | 20K+ links · 2 APIs · 0 existing data overwritten |
 
 ➡️ Full case studies: **[rayifortune.vercel.app/Projects](https://rayifortune.vercel.app/Projects)**
@@ -37,6 +38,7 @@
 **Languages:** TypeScript · JavaScript · Python · SQL<br/>
 **Web:** Next.js · React · Tailwind CSS · Node.js · Express · FastAPI · PostgreSQL · Prisma · Sanity<br/>
 **ML / Data:** TensorFlow · Keras · PyTorch · scikit-learn · OpenCV · NumPy · pandas<br/>
+**AI & Automation:** Claude API · FFmpeg · YouTube Data API · REST APIs<br/>
 **Tools:** Git · Docker · Vercel · Postman · Jupyter
 
 ### Currently
